@@ -15,57 +15,21 @@
         body {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             min-height: 100vh;
-            padding: 40px 0;
-        }
-
-        .todo-container {
-            max-width: 600px;
-            margin: 0 auto;
-            padding: 0 15px;
         }
 
         .todo-card {
             border: none;
-            border-radius: 20px;
             box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
             overflow: hidden;
         }
 
         .todo-header {
             background: linear-gradient(135deg, #5c6bc0 0%, #7e57c2 100%);
-            color: white;
-            padding: 30px;
-            text-align: center;
-        }
-
-        .todo-header h1 {
-            font-weight: 700;
-            margin-bottom: 5px;
-            font-size: clamp(1.5rem, 5vw, 2rem);
-        }
-
-        .todo-header p {
-            opacity: 0.8;
-            margin-bottom: 0;
-            font-size: clamp(0.875rem, 3vw, 1rem);
-        }
-
-        .input-section {
-            padding: 25px;
-            background: #f8f9fa;
-            border-bottom: 1px solid #e9ecef;
-        }
-
-        .form-control:focus {
-            border-color: #7e57c2;
-            box-shadow: 0 0 0 0.2rem rgba(126, 87, 194, 0.25);
         }
 
         .btn-add {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             border: none;
-            padding: 12px 30px;
-            font-weight: 600;
             transition: transform 0.2s, box-shadow 0.2s;
         }
 
@@ -75,24 +39,13 @@
         }
 
         .todo-list {
-            padding: 20px;
             max-height: 400px;
             overflow-y: auto;
         }
 
         .task-item {
-            background: white;
-            border-radius: 12px;
-            padding: 15px 20px;
-            margin-bottom: 12px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
             transition: transform 0.2s, box-shadow 0.2s;
             border-left: 4px solid #667eea;
-            flex-wrap: wrap;
-            gap: 10px;
         }
 
         .task-item:hover {
@@ -112,50 +65,17 @@
 
         .task-id {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
             width: 35px;
             height: 35px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: 700;
-            font-size: 14px;
-            flex-shrink: 0;
         }
 
         .task-item.done .task-id {
             background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
         }
 
-        .task-content {
-            flex-grow: 1;
-            margin: 0 15px;
-            min-width: 0;
-        }
-
-        .task-text {
-            font-size: 16px;
-            color: #333;
-            margin: 0;
-            word-wrap: break-word;
-            overflow-wrap: break-word;
-        }
-
-        .task-actions {
-            display: flex;
-            gap: 8px;
-            flex-shrink: 0;
-        }
-
         .btn-action {
             width: 36px;
             height: 36px;
-            border-radius: 50%;
-            border: none;
-            display: flex;
-            align-items: center;
-            justify-content: center;
             transition: transform 0.2s, box-shadow 0.2s;
         }
 
@@ -163,61 +83,22 @@
             transform: scale(1.1);
         }
 
-        .btn-done {
-            background: #d4edda;
-            color: #28a745;
-        }
-
         .btn-done:hover {
-            background: #28a745;
-            color: white;
+            background: #28a745 !important;
+            color: white !important;
             box-shadow: 0 3px 10px rgba(40, 167, 69, 0.4);
         }
 
-        .btn-edit {
-            background: #fff3cd;
-            color: #ffc107;
-        }
-
         .btn-edit:hover {
-            background: #ffc107;
-            color: white;
+            background: #ffc107 !important;
+            color: white !important;
             box-shadow: 0 3px 10px rgba(255, 193, 7, 0.4);
         }
 
-        .btn-delete {
-            background: #f8d7da;
-            color: #dc3545;
-        }
-
         .btn-delete:hover {
-            background: #dc3545;
-            color: white;
+            background: #dc3545 !important;
+            color: white !important;
             box-shadow: 0 3px 10px rgba(220, 53, 69, 0.4);
-        }
-
-        .empty-state {
-            text-align: center;
-            padding: 40px 20px;
-            color: #6c757d;
-        }
-
-        .empty-state i {
-            font-size: 60px;
-            margin-bottom: 15px;
-            opacity: 0.5;
-        }
-
-        .todo-footer {
-            background: #f8f9fa;
-            padding: 15px 25px;
-            text-align: center;
-            border-top: 1px solid #e9ecef;
-        }
-
-        .task-count {
-            font-size: 14px;
-            color: #6c757d;
         }
 
         /* Custom scrollbar */
@@ -238,232 +119,70 @@
         .todo-list::-webkit-scrollbar-thumb:hover {
             background: #a1a1a1;
         }
-
-        /* Responsive Design - Tablet */
-        @media (max-width: 768px) {
-            body {
-                padding: 20px 0;
-            }
-
-            .todo-header {
-                padding: 25px 20px;
-            }
-
-            .input-section {
-                padding: 20px 15px;
-            }
-
-            .input-group {
-                flex-direction: column;
-                gap: 10px;
-            }
-
-            .input-group .input-group-text {
-                display: none;
-            }
-
-            .input-group .form-control {
-                border-radius: 10px !important;
-                border: 1px solid #dee2e6 !important;
-            }
-
-            .btn-add {
-                width: 100%;
-                border-radius: 10px !important;
-                padding: 12px 20px;
-            }
-
-            .todo-list {
-                padding: 15px;
-                max-height: 350px;
-            }
-
-            .task-item {
-                padding: 12px 15px;
-            }
-
-            .task-content {
-                margin: 0 10px;
-            }
-        }
-
-        /* Responsive Design - Mobile */
-        @media (max-width: 480px) {
-            body {
-                padding: 10px 0;
-            }
-
-            .todo-container {
-                padding: 0 10px;
-            }
-
-            .todo-card {
-                border-radius: 15px;
-            }
-
-            .todo-header {
-                padding: 20px 15px;
-            }
-
-            .todo-header h1 {
-                font-size: 1.4rem;
-            }
-
-            .todo-header h1 i {
-                display: none;
-            }
-
-            .input-section {
-                padding: 15px;
-            }
-
-            .todo-list {
-                padding: 12px;
-                max-height: 300px;
-            }
-
-            .task-item {
-                padding: 12px;
-                flex-wrap: nowrap;
-            }
-
-            .task-id {
-                width: 30px;
-                height: 30px;
-                font-size: 12px;
-            }
-
-            .task-content {
-                margin: 0 8px;
-            }
-
-            .task-text {
-                font-size: 14px;
-            }
-
-            .task-actions {
-                gap: 5px;
-            }
-
-            .btn-action {
-                width: 32px;
-                height: 32px;
-            }
-
-            .btn-action i {
-                font-size: 14px;
-            }
-
-            .todo-footer {
-                padding: 12px 15px;
-            }
-
-            .task-count {
-                font-size: 13px;
-            }
-
-            .empty-state {
-                padding: 30px 15px;
-            }
-
-            .empty-state i {
-                font-size: 45px;
-            }
-
-            .empty-state h5 {
-                font-size: 1rem;
-            }
-
-            .empty-state p {
-                font-size: 0.875rem;
-            }
-        }
-
-        /* Extra small devices */
-        @media (max-width: 360px) {
-            .task-item {
-                flex-direction: column;
-                align-items: flex-start;
-            }
-
-            .task-id {
-                margin-bottom: 8px;
-            }
-
-            .task-content {
-                margin: 0;
-                width: 100%;
-                margin-bottom: 10px;
-            }
-
-            .task-actions {
-                width: 100%;
-                justify-content: flex-end;
-            }
-        }
-
-        /* Touch device optimizations */
-        @media (hover: none) and (pointer: coarse) {
-            .task-item:hover {
-                transform: none;
-            }
-
-            .btn-action:hover {
-                transform: none;
-            }
-
-            .btn-add:hover {
-                transform: none;
-            }
-
-            .btn-action:active {
-                transform: scale(0.95);
-            }
-
-            .btn-add:active {
-                transform: scale(0.98);
-            }
-        }
     </style>
 </head>
 
-<body>
-    <div class="container todo-container">
-        <div class="card todo-card">
-            <!-- Header -->
-            <div class="todo-header">
-                <h1><i class="bi bi-check2-square me-2"></i>Todo List</h1>
-                <p>Organize your tasks efficiently</p>
-            </div>
+<body class="py-3 py-md-4 py-lg-5">
+    <!-- Main Container with Bootstrap responsive classes -->
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-12 col-sm-10 col-md-8 col-lg-6 col-xl-5">
+                <div class="card todo-card rounded-4">
+                    <!-- Header -->
+                    <div class="todo-header text-white p-3 p-md-4 text-center">
+                        <h1 class="fw-bold mb-1 fs-4 fs-md-3">
+                            <i class="bi bi-check2-square me-2 d-none d-sm-inline"></i>Todo List
+                        </h1>
+                        <p class="opacity-75 mb-0 small">Organize your tasks efficiently</p>
+                    </div>
 
-            <!-- Input Section -->
-            <div class="input-section">
-                <div class="input-group">
-                    <span class="input-group-text bg-white border-end-0">
-                        <i class="bi bi-plus-circle text-primary"></i>
-                    </span>
-                    <input type="text" class="form-control border-start-0 py-3" id="todo_input"
-                        placeholder="What needs to be done?">
-                    <button class="btn btn-primary btn-add" type="button" id="btn_add">
-                        <i class="bi bi-plus-lg me-1"></i> Add Task
-                    </button>
+                    <!-- Input Section -->
+                    <div class="input-section bg-light p-3 p-md-4 border-bottom">
+                        <!-- Desktop: Horizontal layout -->
+                        <div class="d-none d-md-block">
+                            <div class="input-group">
+                                <span class="input-group-text bg-white border-end-0">
+                                    <i class="bi bi-plus-circle text-primary"></i>
+                                </span>
+                                <input type="text" class="form-control border-start-0 py-3" id="todo_input_desktop"
+                                    placeholder="What needs to be done?">
+                                <button class="btn btn-primary btn-add px-4" type="button" id="btn_add_desktop">
+                                    <i class="bi bi-plus-lg me-1"></i> Add Task
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Mobile: Stacked layout -->
+                        <div class="d-md-none">
+                            <div class="row g-2">
+                                <div class="col-12">
+                                    <input type="text" class="form-control py-3 rounded-3" id="todo_input_mobile"
+                                        placeholder="What needs to be done?">
+                                </div>
+                                <div class="col-12">
+                                    <button class="btn btn-primary btn-add w-100 py-2 rounded-3" type="button" id="btn_add_mobile">
+                                        <i class="bi bi-plus-lg me-1"></i> Add Task
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Todo List -->
+                    <div class="todo-list p-3 p-md-4" id="todo_list">
+                        <div class="text-center py-4 py-md-5 text-muted">
+                            <i class="bi bi-clipboard-check d-block fs-1 opacity-50 mb-3"></i>
+                            <h5 class="fs-6 fs-md-5">No tasks yet</h5>
+                            <p class="small mb-0">Add a task to get started!</p>
+                        </div>
+                    </div>
+
+                    <!-- Footer -->
+                    <div class="bg-light p-3 text-center border-top">
+                        <span class="small text-muted" id="task_count">
+                            <i class="bi bi-list-task me-1"></i> 0 tasks
+                        </span>
+                    </div>
                 </div>
-            </div>
-
-            <!-- Todo List -->
-            <div class="todo-list" id="todo_list">
-                <div class="empty-state">
-                    <i class="bi bi-clipboard-check"></i>
-                    <h5>No tasks yet</h5>
-                    <p>Add a task to get started!</p>
-                </div>
-            </div>
-
-            <!-- Footer -->
-            <div class="todo-footer">
-                <span class="task-count" id="task_count">
-                    <i class="bi bi-list-task me-1"></i> 0 tasks
-                </span>
             </div>
         </div>
     </div>
@@ -474,14 +193,20 @@
     <script>
         let todo_arr = []
         let todo_list = document.getElementById("todo_list")
-        let btn_add = document.getElementById("btn_add")
-        let todo_input = document.getElementById("todo_input")
         let task_count = document.getElementById("task_count")
+
+        // Handle both desktop and mobile inputs
+        let todo_input_desktop = document.getElementById("todo_input_desktop")
+        let todo_input_mobile = document.getElementById("todo_input_mobile")
+        let btn_add_desktop = document.getElementById("btn_add_desktop")
+        let btn_add_mobile = document.getElementById("btn_add_mobile")
 
         renderTodolist()
 
-        btn_add.addEventListener('click', function () {
-            let todo_text = todo_input.value.trim()
+        // Add task function
+        function addTask() {
+            // Get value from whichever input is visible
+            let todo_text = (window.innerWidth >= 768 ? todo_input_desktop.value : todo_input_mobile.value).trim()
 
             // Check for empty input
             if (todo_text === "") {
@@ -526,17 +251,28 @@
                 icon: 'success',
                 title: 'Task added successfully!'
             })
+        }
+
+        // Event listeners for both desktop and mobile
+        btn_add_desktop.addEventListener('click', addTask)
+        btn_add_mobile.addEventListener('click', addTask)
+
+        todo_input_desktop.addEventListener('keypress', function (e) {
+            if (e.key == 'Enter') addTask()
         })
 
-        todo_input.addEventListener('keypress', function (e) {
-            if (e.key == 'Enter') {
-                btn_add.click()
-            }
+        todo_input_mobile.addEventListener('keypress', function (e) {
+            if (e.key == 'Enter') addTask()
         })
 
         function clearForm() {
-            todo_input.value = ""
-            todo_input.focus()
+            todo_input_desktop.value = ""
+            todo_input_mobile.value = ""
+            if (window.innerWidth >= 768) {
+                todo_input_desktop.focus()
+            } else {
+                todo_input_mobile.focus()
+            }
         }
 
         function del_Task(id) {
@@ -629,31 +365,48 @@
         function renderTodolist() {
             if (todo_arr.length === 0) {
                 todo_list.innerHTML = `
-                    <div class="empty-state">
-                        <i class="bi bi-clipboard-check"></i>
-                        <h5>No tasks yet</h5>
-                        <p>Add a task to get started!</p>
+                    <div class="text-center py-4 py-md-5 text-muted">
+                        <i class="bi bi-clipboard-check d-block fs-1 opacity-50 mb-3"></i>
+                        <h5 class="fs-6 fs-md-5">No tasks yet</h5>
+                        <p class="small mb-0">Add a task to get started!</p>
                     </div>
                 `
             } else {
                 let task_string = ""
                 for (let i = 0; i < todo_arr.length; i++) {
                     task_string += `
-                    <div class="task-item ${todo_arr[i].isDone ? "done" : ""}">
-                        <div class="task-id">${i + 1}</div>
-                        <div class="task-content">
-                            <p class="task-text">${todo_arr[i].task}</p>
-                        </div>
-                        <div class="task-actions">
-                            <button onclick="done_Task(${todo_arr[i].id})" class="btn-action btn-done" title="${todo_arr[i].isDone ? 'Mark as pending' : 'Mark as done'}">
-                                <i class="bi ${todo_arr[i].isDone ? 'bi-arrow-counterclockwise' : 'bi-check-lg'}"></i>
-                            </button>
-                            <button onclick="edit_Task(${todo_arr[i].id})" class="btn-action btn-edit" title="Edit task">
-                                <i class="bi bi-pencil"></i>
-                            </button>
-                            <button onclick="del_Task(${todo_arr[i].id})" class="btn-action btn-delete" title="Delete task">
-                                <i class="bi bi-trash"></i>
-                            </button>
+                    <div class="task-item bg-white rounded-3 p-2 p-md-3 mb-2 mb-md-3 shadow-sm ${todo_arr[i].isDone ? "done" : ""}">
+                        <div class="row align-items-center g-2">
+                            <!-- Task ID Badge -->
+                            <div class="col-auto">
+                                <div class="task-id text-white rounded-circle d-flex align-items-center justify-content-center fw-bold small">
+                                    ${i + 1}
+                                </div>
+                            </div>
+                            <!-- Task Text -->
+                            <div class="col">
+                                <p class="task-text mb-0 text-break">${todo_arr[i].task}</p>
+                            </div>
+                            <!-- Action Buttons -->
+                            <div class="col-12 col-sm-auto">
+                                <div class="d-flex gap-1 gap-md-2 justify-content-end">
+                                    <button onclick="done_Task(${todo_arr[i].id})" 
+                                        class="btn btn-action btn-done rounded-circle d-flex align-items-center justify-content-center p-0 bg-success-subtle text-success" 
+                                        title="${todo_arr[i].isDone ? 'Mark as pending' : 'Mark as done'}">
+                                        <i class="bi ${todo_arr[i].isDone ? 'bi-arrow-counterclockwise' : 'bi-check-lg'}"></i>
+                                    </button>
+                                    <button onclick="edit_Task(${todo_arr[i].id})" 
+                                        class="btn btn-action btn-edit rounded-circle d-flex align-items-center justify-content-center p-0 bg-warning-subtle text-warning" 
+                                        title="Edit task">
+                                        <i class="bi bi-pencil"></i>
+                                    </button>
+                                    <button onclick="del_Task(${todo_arr[i].id})" 
+                                        class="btn btn-action btn-delete rounded-circle d-flex align-items-center justify-content-center p-0 bg-danger-subtle text-danger" 
+                                        title="Delete task">
+                                        <i class="bi bi-trash"></i>
+                                    </button>
+                                </div>
+                            </div>
                         </div>
                     </div>
                     `
